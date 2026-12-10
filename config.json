@@ -1,0 +1,20 @@
+{
+  "title": "Magic Ice Soda",
+  "phase": "KOL Campaign",
+  "subtitle": "KOL Campaign Dashboard",
+  "agency": "",
+  "kpi_views": 800000,
+  "kpi_engagement": null,
+  "media_budget": 20000,
+  "kpi_views_per_kol": 160000,
+  "media_per_kol": 4000,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
+  "kols": [
+    {"name": "ปลาทูสองเข่ง",   "tiktok": "platusongkheng", "followers": 1700000, "post_date": "27/06/2026", "post_url": "https://vt.tiktok.com/ZSsBqHNr4/"},
+    {"name": "tumkomsun",      "tiktok": "tumkomsun",      "followers": 2400000, "post_date": "30/11/69",   "post_url": "https://vt.tiktok.com/ZSsad7rc3/"},
+    {"name": "aot_aot99",      "tiktok": "aot_aot99",      "followers": 2000000, "post_date": "26/11/2026", "post_url": "https://vt.tiktok.com/ZSs5TUybU/"},
+    {"name": "อิหล่าขาเลาะ",    "tiktok": "apirak2539ice",  "followers": 5400000, "post_date": "2/12/69",    "post_url": "https://vt.tiktok.com/ZSsxWSrut/"},
+    {"name": "บักจูโน่",        "tiktok": "juno55555",      "followers": 2600000, "post_date": "26/11/2026", "post_url": "https://vt.tiktok.com/ZSsS5WCPP/"},
+    {"name": "pungpond_candy", "tiktok": "pungpond_candy", "followers": 1900000, "post_date": "1/12/69",    "post_url": "https://vt.tiktok.com/ZSsH6WyXu/"}
+  ]
+}
