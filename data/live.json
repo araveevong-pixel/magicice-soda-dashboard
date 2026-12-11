@@ -1,15 +1,15 @@
 {
  "campaign": "Magic Ice Soda",
- "updated": "2026-12-12T04:27+07:00",
+ "updated": "2026-12-12T04:54+07:00",
  "source": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
  "kpi_from_sheet": {},
  "sheet_budget": {},
  "totals": {
-  "views": 2090500,
-  "likes": 4446,
+  "views": 2091200,
+  "likes": 4447,
   "comments": 67,
   "shares": 335,
-  "saves": 264,
+  "saves": 265,
   "kols": 6,
   "posted": 6
  },
@@ -37,11 +37,11 @@
     "comments": 8,
     "shares": 16,
     "saves": 50,
-    "updated": "2026-12-12T04:27+07:00",
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "platusongkheng",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIDKJxfRCW5rWFaI45rCAf4wEEIDWIPAje4gN8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=PDX7vueyLs85La%2FI3rq%2Bz7PNjWc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIDKJxfRCW5rWFaI45rCAf4wEEIDWIPAje4gN8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=nJe8lUUefAUuEy5xYH6aaZHIurM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@platusongkheng/video/7712795914599173383?_r=1&_t=ZS-9BkguSNvSUs",
    "duration": 66,
    "uploaded": "2026-11-27T17:27+07:00"
@@ -64,16 +64,16 @@
    "post_url": "https://vt.tiktok.com/ZSsad7rc3/",
    "stage": "posted",
    "stats": {
-    "views": 392500,
-    "likes": 1022,
+    "views": 392600,
+    "likes": 1023,
     "comments": 11,
     "shares": 41,
     "saves": 57,
-    "updated": "2026-12-12T04:27+07:00",
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "tumkomsun",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIz17tVw3A99AIpDwIiMhSqBDfRVJsqiACAgNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=g2eIb1Y1Pv%2B34UY4TZLdA70LRH0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIz17tVw3A99AIpDwIiMhSqBDfRVJsqiACAgNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=g2eIb1Y1Pv%2B34UY4TZLdA70LRH0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@tumkomsun/video/7713903918710885650?_r=1&_t=ZS-9BpoU6RHmp6",
    "duration": 78,
    "uploaded": "2026-11-30T17:07+07:00"
@@ -100,12 +100,12 @@
     "likes": 333,
     "comments": 19,
     "shares": 147,
-    "saves": 38,
-    "updated": "2026-12-12T04:27+07:00",
+    "saves": 39,
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "aot_aot99",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=VsNeyGzu8zf1ST0OPzPCkC%2F2zJo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=VsNeyGzu8zf1ST0OPzPCkC%2F2zJo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@aot_aot99/video/7712381418717957397?_r=1&_t=ZS-9BpjtMexrL3",
    "duration": 66,
    "uploaded": "2026-11-26T16:39+07:00"
@@ -128,16 +128,16 @@
    "post_url": "https://vt.tiktok.com/ZSsxWSrut/",
    "stage": "posted",
    "stats": {
-    "views": 374900,
+    "views": 375300,
     "likes": 1821,
     "comments": 18,
     "shares": 96,
     "saves": 69,
-    "updated": "2026-12-12T04:27+07:00",
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "apirak2539ice",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocgHji4JrBiqkSf7ABBR00GDiC4IcIfRDESHP9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=%2B5kBKgv1T3iXNsGbQk7HYFbnap0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocgHji4JrBiqkSf7ABBR00GDiC4IcIfRDESHP9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=PWsquDZs0ijAc5cFVkLdaff05sE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@apirak2539ice/video/7714542927694875910?_r=1&_t=ZS-9Bsh0CgFmDc",
    "duration": 73,
    "uploaded": "2026-12-02T10:27+07:00"
@@ -160,16 +160,16 @@
    "post_url": "https://vt.tiktok.com/ZSsS5WCPP/",
    "stage": "posted",
    "stats": {
-    "views": 316300,
+    "views": 316400,
     "likes": 296,
     "comments": 3,
     "shares": 22,
     "saves": 21,
-    "updated": "2026-12-12T04:27+07:00",
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "juno55555",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooYBdFDfFbvsCnSH6R4sABoEu00QQcCfgrU0hE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=us%2F56%2BZuWAmuhLdV24gQF%2BoNRNE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooYBdFDfFbvsCnSH6R4sABoEu00QQcCfgrU0hE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=us%2F56%2BZuWAmuhLdV24gQF%2BoNRNE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@juno55555/video/7712781730037435700?_r=1&_t=ZS-9Bl5odvPt9W",
    "duration": 74,
    "uploaded": "2026-11-27T16:32+07:00"
@@ -192,16 +192,16 @@
    "post_url": "https://vt.tiktok.com/ZSsH6WyXu/",
    "stage": "posted",
    "stats": {
-    "views": 399100,
+    "views": 399200,
     "likes": 600,
     "comments": 8,
     "shares": 13,
     "saves": 29,
-    "updated": "2026-12-12T04:27+07:00",
+    "updated": "2026-12-12T04:54+07:00",
     "method": "yt-dlp"
    },
    "author": "pungpond_candy",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYUS4FD1jIDeTQdeYdEQ7zCATD4AgpgCHWfIOY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=H3gya04OD%2FF%2BVsVVBo1gBzdCL5I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYUS4FD1jIDeTQdeYdEQ7zCATD4AgpgCHWfIOY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797195600&x-signature=hkBTfxa8fQHj%2FEFxoU6CTGuyI7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@pungpond_candy/video/7714286794325413141?_r=1&_t=ZS-9BrWeQid4m9",
    "duration": 64,
    "uploaded": "2026-12-01T17:52+07:00"
