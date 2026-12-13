@@ -1,12 +1,12 @@
 {
  "campaign": "Magic Ice Soda",
- "updated": "2026-12-13T16:29+07:00",
+ "updated": "2026-12-13T16:56+07:00",
  "source": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
  "kpi_from_sheet": {},
  "sheet_budget": {},
  "totals": {
-  "views": 2157300,
-  "likes": 4629,
+  "views": 2157400,
+  "likes": 4630,
   "comments": 69,
   "shares": 336,
   "saves": 279,
@@ -33,11 +33,11 @@
    "stage": "posted",
    "stats": {
     "views": 315500,
-    "likes": 384,
+    "likes": 385,
     "comments": 8,
     "shares": 16,
     "saves": 50,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "platusongkheng",
@@ -69,11 +69,11 @@
     "comments": 11,
     "shares": 41,
     "saves": 58,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "tumkomsun",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIz17tVw3A99AIpDwIiMhSqBDfRVJsqiACAgNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797325200&x-signature=1emHvhKyxF5F0VA3%2F0InEaZXOb8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIz17tVw3A99AIpDwIiMhSqBDfRVJsqiACAgNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797325200&x-signature=eHQq3u9d%2BEkpohNXlKJqrFVijhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "video_url": "https://www.tiktok.com/@tumkomsun/video/7713903918710885650?_r=1&_t=ZS-9BpoU6RHmp6",
    "duration": 78,
    "uploaded": "2026-11-30T17:07+07:00"
@@ -96,12 +96,12 @@
    "post_url": "https://vt.tiktok.com/ZSs5TUybU/",
    "stage": "posted",
    "stats": {
-    "views": 305100,
+    "views": 305200,
     "likes": 355,
     "comments": 19,
     "shares": 147,
     "saves": 44,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "aot_aot99",
@@ -133,7 +133,7 @@
     "comments": 18,
     "shares": 96,
     "saves": 72,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "apirak2539ice",
@@ -165,7 +165,7 @@
     "comments": 4,
     "shares": 23,
     "saves": 21,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "juno55555",
@@ -197,7 +197,7 @@
     "comments": 9,
     "shares": 13,
     "saves": 34,
-    "updated": "2026-12-13T16:29+07:00",
+    "updated": "2026-12-13T16:56+07:00",
     "method": "yt-dlp"
    },
    "author": "pungpond_candy",
