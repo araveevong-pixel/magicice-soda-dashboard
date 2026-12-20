@@ -1,15 +1,15 @@
 {
  "campaign": "Magic Ice Soda",
- "updated": "2026-12-20T19:26+07:00",
+ "updated": "2026-12-20T19:53+07:00",
  "source": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
  "kpi_from_sheet": {},
  "sheet_budget": {},
  "totals": {
-  "views": 2188900,
-  "likes": 4851,
+  "views": 2189100,
+  "likes": 4853,
   "comments": 70,
   "shares": 342,
-  "saves": 290,
+  "saves": 291,
   "kols": 6,
   "posted": 6
  },
@@ -32,12 +32,12 @@
    "post_url": "https://vt.tiktok.com/ZSsBqHNr4/",
    "stage": "posted",
    "stats": {
-    "views": 316300,
+    "views": 316400,
     "likes": 401,
     "comments": 8,
     "shares": 16,
     "saves": 52,
-    "updated": "2026-12-20T19:26+07:00",
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "platusongkheng",
@@ -69,7 +69,7 @@
     "comments": 11,
     "shares": 41,
     "saves": 61,
-    "updated": "2026-12-20T19:26+07:00",
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "tumkomsun",
@@ -96,16 +96,16 @@
    "post_url": "https://vt.tiktok.com/ZSs5TUybU/",
    "stage": "posted",
    "stats": {
-    "views": 316800,
+    "views": 316900,
     "likes": 394,
     "comments": 20,
     "shares": 149,
-    "saves": 46,
-    "updated": "2026-12-20T19:26+07:00",
+    "saves": 47,
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "aot_aot99",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797940800&x-signature=iJniilWF5O0dKOZdM42dLliqicM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797940800&x-signature=mkgjDWndpL3v%2BgsGKlYGroPHIgg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@aot_aot99/video/7712381418717957397?_r=1&_t=ZS-9BpjtMexrL3",
    "duration": 66,
    "uploaded": "2026-11-26T16:39+07:00"
@@ -129,11 +129,11 @@
    "stage": "posted",
    "stats": {
     "views": 400200,
-    "likes": 1972,
+    "likes": 1974,
     "comments": 18,
     "shares": 100,
     "saves": 75,
-    "updated": "2026-12-20T19:26+07:00",
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "apirak2539ice",
@@ -165,7 +165,7 @@
     "comments": 4,
     "shares": 23,
     "saves": 21,
-    "updated": "2026-12-20T19:26+07:00",
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "juno55555",
@@ -197,7 +197,7 @@
     "comments": 9,
     "shares": 13,
     "saves": 35,
-    "updated": "2026-12-20T19:26+07:00",
+    "updated": "2026-12-20T19:53+07:00",
     "method": "yt-dlp"
    },
    "author": "pungpond_candy",
