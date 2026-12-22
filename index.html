@@ -372,6 +372,8 @@ function render() {
   const L = S.live; if (!L) { $('updated').textContent = 'ยังไม่มีข้อมูล — รอบอทอัปเดตรอบแรก'; return; }
   const C = S.cfg, K = kpis();
   const kols = L.kols || [];
+  // Per-KOL targets come straight from config.json, so edits show without waiting for the bot.
+  kols.forEach(k => { if (C.kpi_views_per_kol) k.kpi_views = C.kpi_views_per_kol; if (C.media_per_kol) k.budget = C.media_per_kol; });
   const posted = kols.filter(k => k.stats);
   const views = posted.reduce((a, k) => a + k.stats.views, 0);
   const engT = posted.reduce((a, k) => a + eng(k.stats), 0);
