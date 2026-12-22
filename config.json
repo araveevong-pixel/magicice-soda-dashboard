@@ -3,10 +3,10 @@
   "phase": "KOL Campaign",
   "subtitle": "KOL Campaign Dashboard",
   "agency": "",
-  "kpi_views": 800000,
+  "kpi_views": 3600000,
   "kpi_engagement": null,
   "media_budget": 20000,
-  "kpi_views_per_kol": 160000,
+  "kpi_views_per_kol": 720000,
   "media_per_kol": 4000,
   "sheet_url": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
   "kols": [
