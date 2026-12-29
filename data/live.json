@@ -1,11 +1,11 @@
 {
  "campaign": "Magic Ice Soda",
- "updated": "2026-12-30T00:07+07:00",
+ "updated": "2026-12-30T00:35+07:00",
  "source": "https://docs.google.com/spreadsheets/d/1xZCpjdtRFo4CmOfLJejeoF8iyqSICwade969WnyvgQQ/edit?gid=1687218622",
  "kpi_from_sheet": {},
  "sheet_budget": {},
  "totals": {
-  "views": 4259000,
+  "views": 4259100,
   "likes": 5982,
   "comments": 69,
   "shares": 370,
@@ -37,7 +37,7 @@
     "comments": 7,
     "shares": 22,
     "saves": 66,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "platusongkheng",
@@ -69,7 +69,7 @@
     "comments": 12,
     "shares": 47,
     "saves": 74,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "tumkomsun",
@@ -96,16 +96,16 @@
    "post_url": "https://vt.tiktok.com/ZSs5TUybU/",
    "stage": "posted",
    "stats": {
-    "views": 660300,
+    "views": 660400,
     "likes": 538,
     "comments": 19,
     "shares": 152,
     "saves": 54,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "aot_aot99",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1798736400&x-signature=Dfoo%2BvU%2B7h5Wx3324t%2BFnaQrf6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogwguINIBSshfA40wivhAsBYNiB9a1ACzztI3H~tplv-tiktokx-origin.image?dr=9636&x-expires=1798736400&x-signature=pl6MW%2B2zlYKQNfQ1%2BuwkNAVzwvI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@aot_aot99/video/7712381418717957397?_r=1&_t=ZS-9BpjtMexrL3",
    "duration": 66,
    "uploaded": "2026-11-26T16:39+07:00"
@@ -133,11 +133,11 @@
     "comments": 18,
     "shares": 105,
     "saves": 90,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "apirak2539ice",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocgHji4JrBiqkSf7ABBR00GDiC4IcIfRDESHP9~tplv-tiktokx-origin.image?dr=9636&x-expires=1798736400&x-signature=eIAMekK1z1eFO6P7spou98fwa%2Fs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocgHji4JrBiqkSf7ABBR00GDiC4IcIfRDESHP9~tplv-tiktokx-origin.image?dr=9636&x-expires=1798736400&x-signature=i2LzKB%2BTvAcbuZxGx0pseEyOUXc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@apirak2539ice/video/7714542927694875910?_r=1&_t=ZS-9Bsh0CgFmDc",
    "duration": 73,
    "uploaded": "2026-12-02T10:27+07:00"
@@ -165,7 +165,7 @@
     "comments": 4,
     "shares": 29,
     "saves": 33,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "juno55555",
@@ -197,7 +197,7 @@
     "comments": 9,
     "shares": 15,
     "saves": 55,
-    "updated": "2026-12-30T00:07+07:00",
+    "updated": "2026-12-30T00:35+07:00",
     "method": "yt-dlp"
    },
    "author": "pungpond_candy",
